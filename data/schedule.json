@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T23:22:10+06:00",
+ "generated_at": "2026-12-07T05:31:07+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [],
  "notices": [
@@ -72,17 +72,27 @@
    "title": "ব্রাহ্মণপাড়ায় শনিবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
    "url": "https://ekattor.tv/news/352198",
    "published": "2026-12-04T09:45:00+00:00",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "start": "07:00",
    "end": "16:00",
    "ambiguous": false,
    "places": "ব্রাহ্মণপাড়ায় শনিবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না\nশুক্রবার, ৪ ডিসেম্বর, ২০২৬, ১১:৪৫ পিএম"
   },
   {
+   "title": "সোমবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
+   "url": "https://www.ntvbd.com/bangladesh/news-1848413",
+   "published": "2026-12-06T09:00:00+00:00",
+   "date": "2026-12-07",
+   "start": "08:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "places": "জরুরি রক্ষণাবেক্ষণ ও গাছের ডালপালা কাটার কাজের জন্য সোমবার (৭ ডিসেম্বর) দেশের বিভিন্ন এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।\nযেসব এলাকায় বিদ্যুৎ বন্ধ থাকবে : সকাল ৮টা থেকে বিকেল ৫টা পর্যন্ত ১১ কেভি থানা ফিডারের আওতাধীন জামতলা, জামাইপাড়া, আরপিননগর, মুক্তারপাড়া, ট্রাফিক পয়েন্ট, তেঘরিয়ার আংশিক, থানা পয়েন্ট, কালিবাড়ি, উকিলপাড়া, কাজীর পয়েন্ট ও প্রিয়াঙ্গন মার্কেট এলাকা।"
+  },
+  {
    "title": "দেশের যেসব এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না",
    "url": "https://ekattor.tv/news/352086",
    "published": "2026-12-02T23:15:00+00:00",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "start": "08:00",
    "end": "17:00",
    "ambiguous": false,
@@ -96,7 +106,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.4
+   "seconds": 4.1
   },
   {
    "id": "dpdc-n",
@@ -104,7 +114,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.2
+   "seconds": 4.1
   },
   {
    "id": "dpdc-o",
@@ -112,7 +122,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 1.5
+   "seconds": 1.2
   },
   {
    "id": "breb-n",
@@ -120,7 +130,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.6
+   "seconds": 3.5
   },
   {
    "id": "bpdb-n",
@@ -128,7 +138,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 29.2
+   "seconds": 29.3
   },
   {
    "id": "nesco-n",
@@ -136,7 +146,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 1,
-   "seconds": 18.7
+   "seconds": 18.8
   },
   {
    "id": "wzpdcl-n",
@@ -144,7 +154,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 5.2
+   "seconds": 3.6
   }
  ]
 }
