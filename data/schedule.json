@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:43:36+06:00",
+ "generated_at": "2026-12-15T16:29:29+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [],
  "notices": [
@@ -22,7 +22,7 @@
    "title": "লোড শেডিং শিডিউল",
    "url": "https://nesco.gov.bd/site/view/notices",
    "type": "page",
-   "slots": 0
+   "slots": 1
   }
  ],
  "news": [
@@ -57,14 +57,14 @@
    "published": "Wed, 20 Jul 2022 07:00:00 GMT"
   },
   {
-   "title": "আজ থেকে সারাদেশে এলাকাভিত্তিক লোডশেডিং - Chandpur Times",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNWE9oUXlMSFd6OUdwTzd1NlJfX3I1SzVrWUhab19wQnAwNUtpU3k0bk1BTUNHU1FXODdnQUpiTmRyYjRYRjNGV2xQUGJqWUdQWmR5TGROc252NjVxRzFIWGpORXBUOFVGeGd1RGpUbHZ2c0o5MDFFQnZraHRTbzQ2RElxWTdFRVhwel91dHBsYVY3SEhpazMtNDFYX20yTVByZnNjeDlyc2ZWd053ZmhHQ2dCTHFjWm9sc3I4LV9JOFYtZHVhWFlUTU9IcXpGaElfVzRRMkhkY1U0alJHSUZPOWdKZTdNN0JEWGhkTXB6U3VPQzFjYXJnVFFqSUJBWkdPRjN0WkstcFpsLVN4QWprR3ZZVlBDN0pPLTNZWGlYYlZaaElyZm02bTJEZVFDeE0zYlE?oc=5",
-   "published": "Tue, 19 Jul 2022 07:00:00 GMT"
-  },
-  {
    "title": "ঢাকায় কোথায় কখন লোডশেডিং - bdnews24.com",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vXzNsMlJQZHFHVFNTRkVhSngzc3ItMHMtc0ZaYlA5QkR6dmxKbHl5bkFtaVZXUHZiMG9TYkhyclNZeUw2RkJ5dnYzWVcydGxza1JmYTRIdllBdlFEZkJlSEduQVRlcVlzRHU5OA?oc=5",
    "published": "Mon, 18 Jul 2022 07:00:00 GMT"
+  },
+  {
+   "title": "রেকর্ড উৎপাদনেও লোডশেডিংয়ে নাকাল গ্রামাঞ্চলের মানুষ - দ্য ডেইলি স্টার বাংলা",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMndQamdOc2VhaERsUGlHNjkyTldKUkx3elY0VEc0cWtFWDFPWE5Ra0JhSU9pOFVYb0lDU1F0UzFlVGpuWXh6bS1vejR3eWJNLXpTWFB4SEFKcGtmRG9jbDRzUTNnbENwS0ZLUjVVSnNlU0IwOXNZcGhBTXJTbFAxelZBcElyVUlvekUtTDU4WGVzbnlj?oc=5",
+   "published": "Tue, 18 Apr 2023 20:10:55 GMT"
   }
  ],
  "planned": [],
@@ -72,8 +72,10 @@
   {
    "id": "desco-n",
    "utility": "DESCO",
-   "ok": false,
-   "error": "500 Server Error: Internal Server Error for url: https://desco.gov.bd/pages/notices"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 4.2
   },
   {
    "id": "dpdc-n",
@@ -81,7 +83,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.3
+   "seconds": 3.4
   },
   {
    "id": "dpdc-o",
@@ -97,7 +99,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.5
+   "seconds": 3.3
   },
   {
    "id": "bpdb-n",
@@ -105,15 +107,15 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 28.8
+   "seconds": 27.9
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
    "ok": true,
-   "slots_found": 0,
+   "slots_found": 1,
    "notices_found": 1,
-   "seconds": 39.5
+   "seconds": 24.9
   },
   {
    "id": "wzpdcl-n",
@@ -121,7 +123,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.0
+   "seconds": 3.7
   }
  ]
 }
