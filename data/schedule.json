@@ -1,8 +1,30 @@
 {
- "generated_at": "2026-12-16T21:47:24+06:00",
+ "generated_at": "2026-12-17T04:51:53+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [],
- "notices": [],
+ "notices": [
+  {
+   "utility": "BPDB",
+   "title": "উৎপাদন উৎপাদন পাওয়ার জেনারেশন ইউনিট সর্বাধিক উৎপাদন দৈনিক উৎপাদনের রেকর্ড উৎপাদন বিবরণী বিদ্যুৎ কেন্দ্রের পরিসংখ্যান (IPP সহ) চাহিদা ও লোডশেডিং দেশব্যাপী",
+   "url": "https://bpdb.gov.bd/site/view/notices",
+   "type": "page",
+   "slots": 0
+  },
+  {
+   "utility": "BPDB",
+   "title": "চাহিদা ও লোডশেডিং",
+   "url": "https://bpdb.gov.bd/pages/static-pages/6922de2e933eb65569e18d6c",
+   "type": "page",
+   "slots": 0
+  },
+  {
+   "utility": "NESCO",
+   "title": "লোড শেডিং শিডিউল",
+   "url": "https://nesco.gov.bd/site/view/notices",
+   "type": "page",
+   "slots": 1
+  }
+ ],
  "news": [
   {
    "title": "বুয়েটে দৈনিক লোডশেডিংয়ের সূচি প্রকাশ - Dainik Shiksha",
@@ -13,11 +35,6 @@
    "title": "বুয়েটে দৈনিক লোডশেডিংয়ের সূচি প্রকাশ - SAMAKAL",
    "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPejFSRWVVV0pheklVbENOUldYaVpIWWNRTTgyRjlyTlBZZkZTZW9DTllybWVVY0NVRDlQM2pRV251b1RxWDVjbzBILXJHdlJwT3M1MV92dTBJWEpBU1lUTEE0c0czN010YlhDZ3JNdHgyMmg3ZWpKZ1I1R1RiOVgwTEhFQ3BBY0NZbjZ1YnFwWEtHd2hZZTBaaUZaU2FSVEVQUGktUThoYUpNejFaYXRiMU5XdjViTzRxdTY5c3pmMm1La0JVT2hRd1NSZk5yYlFHbVQycEhFZ3FvZERfSzZIWE9hYVd2WmptV3piSTc3X0FaRFk0RzhNd0JJVUpsQXVVU19oMkhQbjFGNHVTOEtkRlJmU1FWZGg2QmtGUzJEVkUtSkl2QmRvT0d5V0t2ZkRQMDdKM3l0b1F5Q2Y4bHExTkMyUWxBTU5Qc3NWcnJKZXN3emVIcEswamxma2NIbUt3Ny1BTW5IQkRJRnZOSjhHUWpBNUZnX2YwMkpvUHRUY01uNThFRWJ1UU9mSkJkbm5OVU5xVnFkODA3SzBxeHA1eHJvbTBPNGktcElUa3dZY25PYW5OSE5QeElTMnp4VGdzdnlpalBlOWRkaXJJSkhySjVjWHdOOUViUHFfZlpuZw?oc=5",
    "published": "Sun, 23 Aug 2026 07:00:00 GMT"
-  },
-  {
-   "title": "তীব্র শীত ও জ্বালানি সংকটে তেহরানে লোডশেডিং শুরু - Bangla Tribune",
-   "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQa1k0XzNZcmhhcC1neVdSd1BFTWNKOGNUQ0hza2oxT2lkRkctYnVyRjI1MzdybUlOY3BDSmMtUThfRnVRajRkV19mbjlPdWcyYlZzaF9LYngyYW1LaTZIbGEtbHJhOWUtV2dtUEFrdUp5M3QyVUhuN1dVTEw3X1pJLWJRdTh2RW1DdjBVWktlMjJQWWxHXzFuMl9VY3ZVaDhudGZfcWhsYWdPanV6b3d4bmEzYWtzSHpNSkNEMFJLdWFEZGNtd2hLSnhWX3loUWt3dmtGX0FMVmU3REUwSEwzQnpnaFpWbFpPbnVDQmZSSE9XMEF3NExpTC1iOUFqME53b3VvVnJDeFUyclNFQUJEcEF5Y3ZHekZwb3BLQ0JHbU81Z29JUk5IX2FEQmo4TUpZZU5RZmNNdkhjSC1HWVZkRkY1a3J3NUhUQnlFemwwMzZxWS1VZEpVYVozV1Y3RGtYSzZ2NzFacHlBV2RQeWdDM29MZ2Q3VllHTFItbE5TVnpwclprRGJlQXRiTXVCaE9ZRjlaQlBrUGFUMGtjTFJQLW9xRUxDcl9uSlBvQ25oOTRlUUZKNldJVmpnV2ZSNmwtVVpHTTN0RXlQSjdqSUlMUGphbnBsWTVwb0lkSTVlOG5vN2Q0RXRvOVRLSVE5S0NjREMxNGx4MjNoRDNIaVJ5MlFyWE5vdVRjMjNhNjN2b2YwYkthcDNjRlpwMlRoby1iUkxFbHVnN01USlRyNWZNbXRVU3BEX1ZLZTdaSFdSTnYzMjV3Q3ZTamU0alAySm0xQ1JDckJINzZndEtKa1HSAeMEQVVfeXFMTkFNbFhOQ2JfZGxkb1FMcGNXaDItQVdKOVRST09rUnBnMXMwcnQ0VTAxYlJuYmdlbWprbHlGRllGUFIyeV9FeGVHLUdmbGYxVmxmZEw3N24yWHZUNm5Ca3V0clJycVN1b2o0M3RnUHNSR3FOZmxyUjNob29GekdlNlN0Y2lxbE5SODF1SXR6a3YycnR0WkRCWGpiOUt6ejBoVWg0ZHRtZDJJYzQzWHNjaktuS2YtQXlLYi0zT19jenR1MmpHQjVzT1BMWlRyOHlmZGRKaFBETV9vSFR5ZWFFU1VsYi1sbm8wbVUwX3BKeWhtWDFpYlpKYjVQbjFJRjJrZlIwclM1QXRWakV4aGVrMzJkUjUyMXUzMTA3LVNUc0ZuOGY5aTJuOHkwcHZPMWZTNXdzRHVjNmhoWEdDUFg3cGlVOXpPamJBejQzVjFkZ1RLTUp3cDZGazNyc2w4LW5JRmpJbEdWaGJHTkktM1JhUVdGSnF0cFdfMTFQR2pBcXZudHdfWWFRdDhVbDJlam0yWlRYSUNVNDNWYV9EUlVrZlBBeVZpZHJXN2RMQThUU3BaYjlEYy10OER3MmFtMF9tMk1uYVI3c1VxNVRBQTZwMWh5cGVlMDhrdTl0cnIxNUdWTDlRR2RwS0kyT1k5Y0lKQjktRnJ2VF8yWW1zWC1uLV9JWVdVdkYyZ2xJZVVCTnR4TVVJZnJuZ0RUbFRrRU8ybEpqa0VpV0RfeWNVbU13VFFWMUhHVzJNa1BqZGNKakJnWm42VkdMamFLT3lORFRBV1ZoYVk0YUNPQ3BCWjVMX0RQSVE?oc=5",
-   "published": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "বুয়েটে দিনে পাঁচ ঘণ্টা লোডশেডিং, প্রকাশ হলো নির্দিষ্ট সূচি - Dhaka Tribune Bangla",
@@ -43,6 +60,11 @@
    "title": "প্রথম দিনেই রুটিন ভেঙে লোডশেডিং - প্রথম আলো",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zNElMcUVkZ2JZQnM4Nkp1VGpMUTc0YWlPR0Q5RWtna2xjeWlEdU5WaVphWTFEeGNjSVNFU3BuSm5wSDVINkJxTktsbExVOGVRcjJ0dlk0XzRRVUlj0gFqQVVfeXFMTlhwVE94UXkxZG1CbnB5blBaQUFPbDlvRlRjNTZGWnJsZXV3alhVSG5pVHJIYWloczU3NFYtcVZ5bTZZdU9IQ3ZaU1lnQkhGYUR2cXg3MmJWTHJuRVZwbENXM3RnZE41ZU00dw?oc=5",
    "published": "Wed, 20 Jul 2022 07:00:00 GMT"
+  },
+  {
+   "title": "ঢাকায় কোথায় কখন লোডশেডিং - bdnews24.com",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vXzNsMlJQZHFHVFNTRkVhSngzc3ItMHMtc0ZaYlA5QkR6dmxKbHl5bkFtaVZXUHZiMG9TYkhyclNZeUw2RkJ5dnYzWVcydGxza1JmYTRIdllBdlFEZkJlSEduQVRlcVlzRHU5OA?oc=5",
+   "published": "Mon, 18 Jul 2022 07:00:00 GMT"
   }
  ],
  "planned": [],
@@ -50,14 +72,18 @@
   {
    "id": "desco-n",
    "utility": "DESCO",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='desco.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='desco.gov.bd', port=443) at 0x763980f2a9f0>, 'Co"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 4.3
   },
   {
    "id": "dpdc-n",
    "utility": "DPDC",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dpdc.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.gov.bd', port=443) at 0x76398365d5b0>, 'Conn"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 4.3
   },
   {
    "id": "dpdc-o",
@@ -65,31 +91,39 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 1.3
+   "seconds": 1.2
   },
   {
    "id": "breb-n",
    "utility": "BREB",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='reb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='reb.gov.bd', port=443) at 0x763983525af0>, 'Co"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 4.5
   },
   {
    "id": "bpdb-n",
    "utility": "BPDB",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='bpdb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='bpdb.gov.bd', port=443) at 0x763980f2b9e0>, '"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 2,
+   "seconds": 29.6
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='nesco.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='nesco.gov.bd', port=443) at 0x763980f291c0>,"
+   "ok": true,
+   "slots_found": 1,
+   "notices_found": 1,
+   "seconds": 27.9
   },
   {
    "id": "wzpdcl-n",
    "utility": "WZPDCL",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='wzpdcl.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='wzpdcl.gov.bd', port=443) at 0x763980f2c920"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 3.7
   }
  ]
 }
