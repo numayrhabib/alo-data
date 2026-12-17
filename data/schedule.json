@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:51:53+06:00",
+ "generated_at": "2026-12-17T08:57:44+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [],
  "notices": [
@@ -62,9 +62,9 @@
    "published": "Wed, 20 Jul 2022 07:00:00 GMT"
   },
   {
-   "title": "ঢাকায় কোথায় কখন লোডশেডিং - bdnews24.com",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vXzNsMlJQZHFHVFNTRkVhSngzc3ItMHMtc0ZaYlA5QkR6dmxKbHl5bkFtaVZXUHZiMG9TYkhyclNZeUw2RkJ5dnYzWVcydGxza1JmYTRIdllBdlFEZkJlSEduQVRlcVlzRHU5OA?oc=5",
-   "published": "Mon, 18 Jul 2022 07:00:00 GMT"
+   "title": "আজ থেকে সারাদেশে এলাকাভিত্তিক লোডশেডিং - Chandpur Times",
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNWE9oUXlMSFd6OUdwTzd1NlJfX3I1SzVrWUhab19wQnAwNUtpU3k0bk1BTUNHU1FXODdnQUpiTmRyYjRYRjNGV2xQUGJqWUdQWmR5TGROc252NjVxRzFIWGpORXBUOFVGeGd1RGpUbHZ2c0o5MDFFQnZraHRTbzQ2RElxWTdFRVhwel91dHBsYVY3SEhpazMtNDFYX20yTVByZnNjeDlyc2ZWd053ZmhHQ2dCTHFjWm9sc3I4LV9JOFYtZHVhWFlUTU9IcXpGaElfVzRRMkhkY1U0alJHSUZPOWdKZTdNN0JEWGhkTXB6U3VPQzFjYXJnVFFqSUJBWkdPRjN0WkstcFpsLVN4QWprR3ZZVlBDN0pPLTNZWGlYYlZaaElyZm02bTJEZVFDeE0zYlE?oc=5",
+   "published": "Tue, 19 Jul 2022 07:00:00 GMT"
   }
  ],
  "planned": [],
@@ -75,7 +75,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.3
+   "seconds": 4.6
   },
   {
    "id": "dpdc-n",
@@ -83,7 +83,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.3
+   "seconds": 3.5
   },
   {
    "id": "dpdc-o",
@@ -99,7 +99,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.5
+   "seconds": 3.6
   },
   {
    "id": "bpdb-n",
@@ -107,7 +107,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 29.6
+   "seconds": 25.2
   },
   {
    "id": "nesco-n",
@@ -115,7 +115,7 @@
    "ok": true,
    "slots_found": 1,
    "notices_found": 1,
-   "seconds": 27.9
+   "seconds": 22.5
   },
   {
    "id": "wzpdcl-n",
@@ -123,7 +123,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.7
+   "seconds": 4.1
   }
  ]
 }
