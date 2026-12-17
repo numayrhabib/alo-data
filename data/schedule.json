@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-17T15:14:46+06:00",
+ "generated_at": "2026-12-17T21:57:16+06:00",
  "timezone": "Asia/Dhaka",
- "slots": [],
+ "slots": [
+  {
+   "utility": "NESCO",
+   "area": "বিক্রয় ও বিতরণ বিভাগ, নেসকো,সৈয়দপুর দপ্তরের 33/11 কেভি গোলাহাট উপকেন্দ্রের বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 19/12/2026 ইং. তারিখ রোজ শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 17-12-2026 / দেখুন",
+   "date": "2026-12-19",
+   "start": "08:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "শিবগঞ্জ বিদ্যুৎ সরবরাহ, নেসকো, চাঁপাইনবাবগঞ্জ দপ্তরের 33/11 কেভি শিবগঞ্জ উপকেন্দ্রের বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 19/12/2026 ইং. তারিখ রোজ শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 17-12-2026 / দেখুন",
+   "date": "2026-12-19",
+   "start": "08:00",
+   "end": "13:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  }
+ ],
  "notices": [
   {
    "utility": "BPDB",
@@ -22,7 +43,7 @@
    "title": "লোড শেডিং শিডিউল",
    "url": "https://nesco.gov.bd/site/view/notices",
    "type": "page",
-   "slots": 1
+   "slots": 2
   }
  ],
  "news": [
@@ -67,7 +88,18 @@
    "published": "Mon, 18 Jul 2022 07:00:00 GMT"
   }
  ],
- "planned": [],
+ "planned": [
+  {
+   "title": "শুক্রবার ১০ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
+   "url": "https://www.dhakapost.com/country/506116",
+   "published": "2026-12-17T06:56:00+00:00",
+   "date": "2026-12-18",
+   "start": "07:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "places": "বার্ষিক রক্ষণাবেক্ষণ কাজের জন্য নাটোরের বড়াইগ্রাম উপজেলার কয়েকটি এলাকায় শুক্রবার (১৮ ডিসেম্বর) টানা ১০ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।\nএ সময় বনপাড়া পৌরসভা, জোয়াড়ি ইউনিয়ন, মাঝগাঁও ইউনিয়ন, দুয়াড়িয়া ইউনিয়ন (আংশিক), নগর, গোপালপুর, চান্দাই ইউনিয়নের এলাকার গ্রাহকরা বিদ্যুৎবিহীন থাকবেন। ফলে এসব এলাকার গ্রাহকদের সাময়িক ভোগান্তির মুখে পড়তে হতে পারে।"
+  }
+ ],
  "sources": [
   {
    "id": "desco-n",
@@ -75,7 +107,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 2.8
+   "seconds": 5.8
   },
   {
    "id": "dpdc-n",
@@ -83,7 +115,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.0
+   "seconds": 4.6
   },
   {
    "id": "dpdc-o",
@@ -91,7 +123,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 1.2
+   "seconds": 2.4
   },
   {
    "id": "breb-n",
@@ -99,7 +131,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.3
+   "seconds": 4.3
   },
   {
    "id": "bpdb-n",
@@ -107,15 +139,15 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 26.3
+   "seconds": 31.1
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
    "ok": true,
-   "slots_found": 1,
+   "slots_found": 2,
    "notices_found": 1,
-   "seconds": 26.8
+   "seconds": 6.4
   },
   {
    "id": "wzpdcl-n",
@@ -123,7 +155,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.5
+   "seconds": 5.6
   }
  ]
 }
