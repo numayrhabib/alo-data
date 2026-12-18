@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:29:54+06:00",
+ "generated_at": "2026-12-18T15:58:22+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [
   {
@@ -92,7 +92,7 @@
   {
    "title": "আজ টানা ১০ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
    "url": "https://www.ntvbd.com/bangladesh/news-1854093",
-   "published": "2026-12-17T16:43:00+00:00",
+   "published": "2026-12-17T22:25:00+00:00",
    "date": "2026-12-18",
    "start": "07:00",
    "end": "17:00",
@@ -117,7 +117,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.1
+   "seconds": 6.3
   },
   {
    "id": "dpdc-n",
@@ -125,7 +125,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.1
+   "seconds": 4.1
   },
   {
    "id": "dpdc-o",
@@ -133,7 +133,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 1.2
+   "seconds": 1.4
   },
   {
    "id": "breb-n",
@@ -141,7 +141,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.3
+   "seconds": 3.8
   },
   {
    "id": "bpdb-n",
@@ -149,7 +149,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 32.0
+   "seconds": 29.9
   },
   {
    "id": "nesco-n",
@@ -157,7 +157,7 @@
    "ok": true,
    "slots_found": 2,
    "notices_found": 1,
-   "seconds": 8.1
+   "seconds": 7.0
   },
   {
    "id": "wzpdcl-n",
@@ -165,7 +165,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.3
+   "seconds": 3.5
   }
  ]
 }
