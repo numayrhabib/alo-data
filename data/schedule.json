@@ -1,29 +1,30 @@
 {
- "generated_at": "2026-12-19T22:01:50+06:00",
+ "generated_at": "2026-12-20T01:36:53+06:00",
  "timezone": "Asia/Dhaka",
- "slots": [
+ "slots": [],
+ "notices": [
   {
-   "utility": "NESCO",
-   "area": "বিক্রয় ও বিতরণ বিভাগ, নেসকো,সৈয়দপুর দপ্তরের 33/11 কেভি গোলাহাট উপকেন্দ্রের বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 19/12/2026 ইং. তারিখ রোজ শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 17-12-2026 / দেখুন",
-   "date": "2026-12-19",
-   "start": "08:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "source_url": "https://nesco.gov.bd/site/view/notices",
-   "source_id": "nesco-n"
+   "utility": "BPDB",
+   "title": "উৎপাদন উৎপাদন পাওয়ার জেনারেশন ইউনিট সর্বাধিক উৎপাদন দৈনিক উৎপাদনের রেকর্ড উৎপাদন বিবরণী বিদ্যুৎ কেন্দ্রের পরিসংখ্যান (IPP সহ) চাহিদা ও লোডশেডিং দেশব্যাপী",
+   "url": "https://bpdb.gov.bd/site/view/notices",
+   "type": "page",
+   "slots": 0
+  },
+  {
+   "utility": "BPDB",
+   "title": "চাহিদা ও লোডশেডিং",
+   "url": "https://bpdb.gov.bd/pages/static-pages/6922de2e933eb65569e18d6c",
+   "type": "page",
+   "slots": 0
   },
   {
    "utility": "NESCO",
-   "area": "শিবগঞ্জ বিদ্যুৎ সরবরাহ, নেসকো, চাঁপাইনবাবগঞ্জ দপ্তরের 33/11 কেভি শিবগঞ্জ উপকেন্দ্রের বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 19/12/2026 ইং. তারিখ রোজ শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 17-12-2026 / দেখুন",
-   "date": "2026-12-19",
-   "start": "08:00",
-   "end": "13:00",
-   "ambiguous": false,
-   "source_url": "https://nesco.gov.bd/site/view/notices",
-   "source_id": "nesco-n"
+   "title": "লোড শেডিং শিডিউল",
+   "url": "https://nesco.gov.bd/site/view/notices",
+   "type": "page",
+   "slots": 1
   }
  ],
- "notices": [],
  "news": [
   {
    "title": "বুয়েটে দৈনিক লোডশেডিংয়ের সূচি প্রকাশ - Dainik Shiksha",
@@ -34,6 +35,11 @@
    "title": "বুয়েটে দৈনিক লোডশেডিংয়ের সূচি প্রকাশ - SAMAKAL",
    "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPejFSRWVVV0pheklVbENOUldYaVpIWWNRTTgyRjlyTlBZZkZTZW9DTllybWVVY0NVRDlQM2pRV251b1RxWDVjbzBILXJHdlJwT3M1MV92dTBJWEpBU1lUTEE0c0czN010YlhDZ3JNdHgyMmg3ZWpKZ1I1R1RiOVgwTEhFQ3BBY0NZbjZ1YnFwWEtHd2hZZTBaaUZaU2FSVEVQUGktUThoYUpNejFaYXRiMU5XdjViTzRxdTY5c3pmMm1La0JVT2hRd1NSZk5yYlFHbVQycEhFZ3FvZERfSzZIWE9hYVd2WmptV3piSTc3X0FaRFk0RzhNd0JJVUpsQXVVU19oMkhQbjFGNHVTOEtkRlJmU1FWZGg2QmtGUzJEVkUtSkl2QmRvT0d5V0t2ZkRQMDdKM3l0b1F5Q2Y4bHExTkMyUWxBTU5Qc3NWcnJKZXN3emVIcEswamxma2NIbUt3Ny1BTW5IQkRJRnZOSjhHUWpBNUZnX2YwMkpvUHRUY01uNThFRWJ1UU9mSkJkbm5OVU5xVnFkODA3SzBxeHA1eHJvbTBPNGktcElUa3dZY25PYW5OSE5QeElTMnp4VGdzdnlpalBlOWRkaXJJSkhySjVjWHdOOUViUHFfZlpuZw?oc=5",
    "published": "Sun, 23 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "তীব্র শীত ও জ্বালানি সংকটে তেহরানে লোডশেডিং শুরু - Bangla Tribune",
+   "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQa1k0XzNZcmhhcC1neVdSd1BFTWNKOGNUQ0hza2oxT2lkRkctYnVyRjI1MzdybUlOY3BDSmMtUThfRnVRajRkV19mbjlPdWcyYlZzaF9LYngyYW1LaTZIbGEtbHJhOWUtV2dtUEFrdUp5M3QyVUhuN1dVTEw3X1pJLWJRdTh2RW1DdjBVWktlMjJQWWxHXzFuMl9VY3ZVaDhudGZfcWhsYWdPanV6b3d4bmEzYWtzSHpNSkNEMFJLdWFEZGNtd2hLSnhWX3loUWt3dmtGX0FMVmU3REUwSEwzQnpnaFpWbFpPbnVDQmZSSE9XMEF3NExpTC1iOUFqME53b3VvVnJDeFUyclNFQUJEcEF5Y3ZHekZwb3BLQ0JHbU81Z29JUk5IX2FEQmo4TUpZZU5RZmNNdkhjSC1HWVZkRkY1a3J3NUhUQnlFemwwMzZxWS1VZEpVYVozV1Y3RGtYSzZ2NzFacHlBV2RQeWdDM29MZ2Q3VllHTFItbE5TVnpwclprRGJlQXRiTXVCaE9ZRjlaQlBrUGFUMGtjTFJQLW9xRUxDcl9uSlBvQ25oOTRlUUZKNldJVmpnV2ZSNmwtVVpHTTN0RXlQSjdqSUlMUGphbnBsWTVwb0lkSTVlOG5vN2Q0RXRvOVRLSVE5S0NjREMxNGx4MjNoRDNIaVJ5MlFyWE5vdVRjMjNhNjN2b2YwYkthcDNjRlpwMlRoby1iUkxFbHVnN01USlRyNWZNbXRVU3BEX1ZLZTdaSFdSTnYzMjV3Q3ZTamU0alAySm0xQ1JDckJINzZndEtKa1HSAeMEQVVfeXFMTkFNbFhOQ2JfZGxkb1FMcGNXaDItQVdKOVRST09rUnBnMXMwcnQ0VTAxYlJuYmdlbWprbHlGRllGUFIyeV9FeGVHLUdmbGYxVmxmZEw3N24yWHZUNm5Ca3V0clJycVN1b2o0M3RnUHNSR3FOZmxyUjNob29GekdlNlN0Y2lxbE5SODF1SXR6a3YycnR0WkRCWGpiOUt6ejBoVWg0ZHRtZDJJYzQzWHNjaktuS2YtQXlLYi0zT19jenR1MmpHQjVzT1BMWlRyOHlmZGRKaFBETV9vSFR5ZWFFU1VsYi1sbm8wbVUwX3BKeWhtWDFpYlpKYjVQbjFJRjJrZlIwclM1QXRWakV4aGVrMzJkUjUyMXUzMTA3LVNUc0ZuOGY5aTJuOHkwcHZPMWZTNXdzRHVjNmhoWEdDUFg3cGlVOXpPamJBejQzVjFkZ1RLTUp3cDZGazNyc2w4LW5JRmpJbEdWaGJHTkktM1JhUVdGSnF0cFdfMTFQR2pBcXZudHdfWWFRdDhVbDJlam0yWlRYSUNVNDNWYV9EUlVrZlBBeVZpZHJXN2RMQThUU3BaYjlEYy10OER3MmFtMF9tMk1uYVI3c1VxNVRBQTZwMWh5cGVlMDhrdTl0cnIxNUdWTDlRR2RwS0kyT1k5Y0lKQjktRnJ2VF8yWW1zWC1uLV9JWVdVdkYyZ2xJZVVCTnR4TVVJZnJuZ0RUbFRrRU8ybEpqa0VpV0RfeWNVbU13VFFWMUhHVzJNa1BqZGNKakJnWm42VkdMamFLT3lORFRBV1ZoYVk0YUNPQ3BCWjVMX0RQSVE?oc=5",
+   "published": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "বুয়েটের লোডশেডিং সূচিতে বড় পরিবর্তন, বাতিল আগের বিজ্ঞপ্তি - NewsNow24",
@@ -59,57 +65,25 @@
    "title": "প্রথম দিনেই রুটিন ভেঙে লোডশেডিং - প্রথম আলো",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zNElMcUVkZ2JZQnM4Nkp1VGpMUTc0YWlPR0Q5RWtna2xjeWlEdU5WaVphWTFEeGNjSVNFU3BuSm5wSDVINkJxTktsbExVOGVRcjJ0dlk0XzRRVUlj0gFqQVVfeXFMTlhwVE94UXkxZG1CbnB5blBaQUFPbDlvRlRjNTZGWnJsZXV3alhVSG5pVHJIYWloczU3NFYtcVZ5bTZZdU9IQ3ZaU1lnQkhGYUR2cXg3MmJWTHJuRVZwbENXM3RnZE41ZU00dw?oc=5",
    "published": "Wed, 20 Jul 2022 07:00:00 GMT"
-  },
-  {
-   "title": "রেকর্ড উৎপাদনেও লোডশেডিংয়ে নাকাল গ্রামাঞ্চলের মানুষ - দ্য ডেইলি স্টার বাংলা",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMndQamdOc2VhaERsUGlHNjkyTldKUkx3elY0VEc0cWtFWDFPWE5Ra0JhSU9pOFVYb0lDU1F0UzFlVGpuWXh6bS1vejR3eWJNLXpTWFB4SEFKcGtmRG9jbDRzUTNnbENwS0ZLUjVVSnNlU0IwOXNZcGhBTXJTbFAxelZBcElyVUlvekUtTDU4WGVzbnlj?oc=5",
-   "published": "Tue, 18 Apr 2023 20:10:55 GMT"
   }
  ],
- "planned": [
-  {
-   "title": "শুক্রবার ১০ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
-   "url": "https://www.dhakapost.com/country/506116",
-   "published": "2026-12-17T06:56:00+00:00",
-   "date": "2026-12-19",
-   "start": "07:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "places": "বার্ষিক রক্ষণাবেক্ষণ কাজের জন্য নাটোরের বড়াইগ্রাম উপজেলার কয়েকটি এলাকায় শনিবার (১৯ ডিসেম্বর) টানা ১০ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।\nএ সময় বনপাড়া পৌরসভা, জোয়াড়ি ইউনিয়ন, মাঝগাঁও ইউনিয়ন, দুয়াড়িয়া ইউনিয়ন (আংশিক), নগর, গোপালপুর, চান্দাই ইউনিয়নের এলাকার গ্রাহকরা বিদ্যুৎবিহীন থাকবেন। ফলে এসব এলাকার গ্রাহকদের সাময়িক ভোগান্তির মুখে পড়তে হতে পারে।"
-  },
-  {
-   "title": "শনিবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
-   "url": "https://rtvonline.com/country/422230",
-   "published": "2026-12-18T04:02:00+00:00",
-   "date": "2026-12-19",
-   "start": "08:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "places": "প্রধান সম্পাদক : সৈয়দ আশিক রহমান বেঙ্গল মিডিয়া করপোরেশন লিমিটেড,১০২ কাজী নজরুল ইসলাম এভিনিউ কারওয়ান বাজার, ঢাকা-১২১৫\r\nবার্ষিক রক্ষণাবেক্ষণ কাজের জন্য শনিবার (১৯ ডিসেম্বর) নীলফামারী ও চাঁপাইনবাবগঞ্জের বেশকিছু এলাকায় দীর্ঘসময় বিদ্যুৎ থাকবে না। বৃহস্পতিবার (১৭ ডিসেম্বর) নর্দান ইলেকট্রিসিটি সাপ্লাই পিএলসির (নেসকো) সৈয়দপুর বিক্রয় ও বিতরণ বিভাগ এবং শিবগঞ্জ বিদ্যুৎ সরবরাহ কেন্দ্র থেকে পৃথক বিজ্ঞপ্তিতে এ তথ্য জানানো হয়েছে। এর মধ্যে শনিবার নীলফামারীর সৈয়দপুর উপজেলার বেশকিছু এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না। এ বিষয়ে নেসকো সৈয়দপুরের বিক্রয় ও বিতরণ বিভাগের নির্বাহী প্রকৌশলীর সই করা এক বিজ্ঞপ্তিতে জানানো হয়েছে, বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের স্বার্থে শনিবার সকাল ৮টা থেকে বিকেল ৫টা পর্যন্ত মোট ৯ ঘণ্টা নেসকো সৈয়দপুরের বিক্রয় ও বিতরণ বিভাগের আওতাধীন বেশকিছু এলাকায় বিদ্যুৎ সরবরাহ বন্ধ থাকবে। এই এলাকাগুলো হলো— গোলাহাট ৩৩/১১ কেভি উপকেন্দ্রের আওতাধীন ৩৩ কেভি রেলওয়ে, ৩৩ কেভি হাজারীর হাট পিবিএস, "
-  },
-  {
-   "title": "শনিবার চিলমারীতে ৮ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে",
-   "url": "https://www.dhakapost.com/country/506315",
-   "published": "2026-12-18T16:00:00+00:00",
-   "date": "2026-12-19",
-   "start": "09:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "places": "কুড়িগ্রামের চিলমারীতে ১১ কেভি বিদ্যুৎ লাইনের আশপাশে গাছপালা কর্তনের কাজের জন্য শনিবার (১৯ ডিসেম্বর) ৮ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।\nতিনি বলেন, চিলমারী উপকেন্দ্রের ৫ নম্বর প্রপার ফিডারের আওতাধীন উপজেলার থানাহাট ইউনিয়নের ছোট কুষ্টারী, ডাওয়াইটারী, শামছপাড়া, মাটিকাটা, জুম্মাপাড়া ও সবুজপাড়াসহ সংশ্লিষ্ট এলাকায় গাছপালার ডাল কর্তন করা হবে। এজন্য সকাল ৯টা থেকে বিকেল ৫টা পর্যন্ত বিদ্যুৎ সরবরাহ বন্ধ থাকবে। সাময়িক অসুবিধার জন্য গ্রাহকদের কাছে দুঃখ প্রকাশ ও সবার সহযোগিতা কামনা করছি।"
-  }
- ],
+ "planned": [],
  "sources": [
   {
    "id": "desco-n",
    "utility": "DESCO",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='desco.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='desco.gov.bd', port=443) at 0x7f722b232c60>, 'Co"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 4.1
   },
   {
    "id": "dpdc-n",
    "utility": "DPDC",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dpdc.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.gov.bd', port=443) at 0x7f722d90c8c0>, 'Conn"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 4.0
   },
   {
    "id": "dpdc-o",
@@ -117,31 +91,39 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 1.3
+   "seconds": 1.4
   },
   {
    "id": "breb-n",
    "utility": "BREB",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='reb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='reb.gov.bd', port=443) at 0x7f722cb1e2a0>, 'Co"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 3.4
   },
   {
    "id": "bpdb-n",
    "utility": "BPDB",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='bpdb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='bpdb.gov.bd', port=443) at 0x7f722b233950>, '"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 2,
+   "seconds": 29.8
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='nesco.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='nesco.gov.bd', port=443) at 0x7f722b233320>,"
+   "ok": true,
+   "slots_found": 1,
+   "notices_found": 1,
+   "seconds": 27.0
   },
   {
    "id": "wzpdcl-n",
    "utility": "WZPDCL",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='wzpdcl.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='wzpdcl.gov.bd', port=443) at 0x7f722b234ce0"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 3.8
   }
  ]
 }
