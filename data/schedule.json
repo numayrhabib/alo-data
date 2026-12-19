@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T17:21:23+06:00",
+ "generated_at": "2026-12-19T22:01:50+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [
   {
@@ -61,9 +61,9 @@
    "published": "Wed, 20 Jul 2022 07:00:00 GMT"
   },
   {
-   "title": "ঢাকায় কোথায় কখন লোডশেডিং - bdnews24.com",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vXzNsMlJQZHFHVFNTRkVhSngzc3ItMHMtc0ZaYlA5QkR6dmxKbHl5bkFtaVZXUHZiMG9TYkhyclNZeUw2RkJ5dnYzWVcydGxza1JmYTRIdllBdlFEZkJlSEduQVRlcVlzRHU5OA?oc=5",
-   "published": "Mon, 18 Jul 2022 07:00:00 GMT"
+   "title": "রেকর্ড উৎপাদনেও লোডশেডিংয়ে নাকাল গ্রামাঞ্চলের মানুষ - দ্য ডেইলি স্টার বাংলা",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMndQamdOc2VhaERsUGlHNjkyTldKUkx3elY0VEc0cWtFWDFPWE5Ra0JhSU9pOFVYb0lDU1F0UzFlVGpuWXh6bS1vejR3eWJNLXpTWFB4SEFKcGtmRG9jbDRzUTNnbENwS0ZLUjVVSnNlU0IwOXNZcGhBTXJTbFAxelZBcElyVUlvekUtTDU4WGVzbnlj?oc=5",
+   "published": "Tue, 18 Apr 2023 20:10:55 GMT"
   }
  ],
  "planned": [
@@ -103,13 +103,13 @@
    "id": "desco-n",
    "utility": "DESCO",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='desco.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='desco.gov.bd', port=443) at 0x7f6674e2eae0>, 'Co"
+   "error": "HTTPSConnectionPool(host='desco.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='desco.gov.bd', port=443) at 0x7f722b232c60>, 'Co"
   },
   {
    "id": "dpdc-n",
    "utility": "DPDC",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='dpdc.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.gov.bd', port=443) at 0x7f6676b4d310>, 'Conn"
+   "error": "HTTPSConnectionPool(host='dpdc.gov.bd', port=443): Max retries exceeded with url: /pages/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.gov.bd', port=443) at 0x7f722d90c8c0>, 'Conn"
   },
   {
    "id": "dpdc-o",
@@ -117,31 +117,31 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 1.4
+   "seconds": 1.3
   },
   {
    "id": "breb-n",
    "utility": "BREB",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='reb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='reb.gov.bd', port=443) at 0x7f6675ce1310>, 'Co"
+   "error": "HTTPSConnectionPool(host='reb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='reb.gov.bd', port=443) at 0x7f722cb1e2a0>, 'Co"
   },
   {
    "id": "bpdb-n",
    "utility": "BPDB",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='bpdb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='bpdb.gov.bd', port=443) at 0x7f6674e2f9b0>, '"
+   "error": "HTTPSConnectionPool(host='bpdb.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='bpdb.gov.bd', port=443) at 0x7f722b233950>, '"
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='nesco.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='nesco.gov.bd', port=443) at 0x7f6674e2e240>,"
+   "error": "HTTPSConnectionPool(host='nesco.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='nesco.gov.bd', port=443) at 0x7f722b233320>,"
   },
   {
    "id": "wzpdcl-n",
    "utility": "WZPDCL",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='wzpdcl.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='wzpdcl.gov.bd', port=443) at 0x7f6674e38bc0"
+   "error": "HTTPSConnectionPool(host='wzpdcl.gov.bd', port=443): Max retries exceeded with url: /site/view/notices (Caused by ConnectTimeoutError(<HTTPSConnection(host='wzpdcl.gov.bd', port=443) at 0x7f722b234ce0"
   }
  ]
 }
