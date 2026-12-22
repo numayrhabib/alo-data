@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-22T10:02:55+06:00",
+ "generated_at": "2026-12-22T17:55:26+06:00",
  "timezone": "Asia/Dhaka",
- "slots": [],
+ "slots": [
+  {
+   "utility": "NESCO",
+   "area": "বিদ্যুৎ বন্ধের বিজ্ঞপ্তিঃ বিবিবি-5, নেসকো, রাজশাহী দপ্তরের মেহেরচন্ডী 33/11 কেভি উপকেন্দ্রের মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 26/12/2026 ইং তারিখ (রোজ শনিবার) বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 21-12-2026 / দেখুন",
+   "date": "2026-12-22",
+   "start": "08:00",
+   "end": "16:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "শনিবার বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য বিদ্যুৎ",
+   "date": "2026-12-22",
+   "start": "08:00",
+   "end": "20:00",
+   "ambiguous": false,
+   "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nesco/2026/11/832a1a3d-24c3-4632-aca4-d943feea6e6a.pdf",
+   "source_id": "nesco-n"
+  }
+ ],
  "notices": [
   {
    "utility": "BPDB",
@@ -22,7 +43,7 @@
    "title": "লোড শেডিং শিডিউল",
    "url": "https://nesco.gov.bd/site/view/notices",
    "type": "page",
-   "slots": 0
+   "slots": 2
   }
  ],
  "news": [
@@ -40,6 +61,11 @@
    "title": "বুয়েটে দিনে পাঁচ ঘণ্টা লোডশেডিং, প্রকাশ হলো নির্দিষ্ট সূচি - Dhaka Tribune Bangla",
    "link": "https://news.google.com/rss/articles/CBMiowRBVV95cUxPQmc2QmprT3NJQTdsVHRKOWQ3YmdKT3ByaGNQSV9LTjI1ZERFYm5GM3BPVnhWY215Yi1lOVdXSmwxYUYxSW14M2doOG5KcnUxTXQzS1g2TGhIcEdUcmNfYTNFdjBpMnpQbThqZWtKenhCbk5SbEpjZVVvM2FISmpDeWgyN3pIcVA5Zjd0RGo4LXlqWDNuNTMtV21Ra2lRN05waU9aanZ0MzJHbmE3M3g1d3dnQjNpTk1tcEJCMFNYYTFFMnRRLUNTem5KaGw4dUNlbHpPT1lvZ0lqcmhDZ1EzcmhMSF9YM3ZNV3ZseFhVNHJTVU96Y0Z1Yy1QVXFOWTRlYzBpalRrTUNRdTdINWpDSlBaYUJKTU54MlRpQ3RtMXU4NU80RGdZNzVvR1k3WjlKS1BmUGJrMGF5cVZWZ1RmN29rSkJjMm1yZEdUM1JXWWd2ajRvM2dfTjNkMDdBVTN3NnlfOFRnX2RwajFkRmJzd1FsX0hBcXpnSFhObEtCM2t5M1NGXy13bzBQSW1zVXpnNGJEUU9QYkVDNW9rb2dGd3JIM3VvQno3Vkl0cFFkTUNncU5GUWNLRERoR0xQd2Jod3F4NjFMaGRxRmxiODkzSlVzeWh1bUxxcjlnQnBSdnFTU2VkRTM0QmtnZzlIRXJ2NXJ1NkFqMk5lSnpCUzVnVTFCYjJkbHFLLWMzX3ZrX1VrRFFqNDJ5V2JJWWw4X01iZHJV0gGoBEFVX3lxTE9YODVpM29zSENQX01IRTdSSWR2REI3YXhvd1F3aVZYR2dxeUtibkJDdzdTR0hpQ3RyeXRmMEc1WWJTZzMxZ0dIam4yQVA2czdxMm1qcnNWV09XXzU2Z0FFVmpzWTRscU5uWXlmcWF2cmZ5V2E0S2wwS3BtR1lLZ2Voa3doT2twMG95cU5kQzBsSjR5RXY4RkRfMWNxNm1uYzY0a2wwM05taWhLeWFsTXV5R09XbWpIcC1Cb1hRWGFvbEFUN19KdnctNnNOQ3MzZnRodEdORG0xNG00bUdib2Z2UWxWTzZvQ1hQb1FtOFV5NE82SWZxTWZDWWI4WWpyZE5OR2d3YUdKeDJBV2xNMzI0VkFFNTl1M1E5QVRDdjNZbTMwRk9UeHJ5OTd5WmI2NE1wbmt0QUtvbVQxQkI0elcwcHRCS0hDVFlBX3JLc1I5UHh1RVNLVDBWZUFoazBWTzI3d0VCaWJXYXNFX3RXZ1hDRjNOdC1ya3pLR2NFSGhhZm1XWFl2N3ZYM01pSkpSUk5ERHctY2hwQVVfZGVjN3BBdzR6SWZvbjBnVjRwR0lFX3N6N2p1VHpIbHhYRlpSd0FVd19tRVhZQjhIVkp0NktTRnYtVnpvTGVDSllVTjdxbWFlS2lfOGV3VkljTUJHNGVfS3BMLXBPdk5MQ01kXzFFNVNMRHN6b3M3TC1GSjBzZWl5RHc2WVh6aFNRR21yLVdoUXNvcFVXTA?oc=5",
    "published": "Sun, 23 Aug 2026 07:00:00 GMT"
+  },
+  {
+   "title": "তীব্র শীত ও জ্বালানি সংকটে তেহরানে লোডশেডিং শুরু - Bangla Tribune",
+   "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxQa1k0XzNZcmhhcC1neVdSd1BFTWNKOGNUQ0hza2oxT2lkRkctYnVyRjI1MzdybUlOY3BDSmMtUThfRnVRajRkV19mbjlPdWcyYlZzaF9LYngyYW1LaTZIbGEtbHJhOWUtV2dtUEFrdUp5M3QyVUhuN1dVTEw3X1pJLWJRdTh2RW1DdjBVWktlMjJQWWxHXzFuMl9VY3ZVaDhudGZfcWhsYWdPanV6b3d4bmEzYWtzSHpNSkNEMFJLdWFEZGNtd2hLSnhWX3loUWt3dmtGX0FMVmU3REUwSEwzQnpnaFpWbFpPbnVDQmZSSE9XMEF3NExpTC1iOUFqME53b3VvVnJDeFUyclNFQUJEcEF5Y3ZHekZwb3BLQ0JHbU81Z29JUk5IX2FEQmo4TUpZZU5RZmNNdkhjSC1HWVZkRkY1a3J3NUhUQnlFemwwMzZxWS1VZEpVYVozV1Y3RGtYSzZ2NzFacHlBV2RQeWdDM29MZ2Q3VllHTFItbE5TVnpwclprRGJlQXRiTXVCaE9ZRjlaQlBrUGFUMGtjTFJQLW9xRUxDcl9uSlBvQ25oOTRlUUZKNldJVmpnV2ZSNmwtVVpHTTN0RXlQSjdqSUlMUGphbnBsWTVwb0lkSTVlOG5vN2Q0RXRvOVRLSVE5S0NjREMxNGx4MjNoRDNIaVJ5MlFyWE5vdVRjMjNhNjN2b2YwYkthcDNjRlpwMlRoby1iUkxFbHVnN01USlRyNWZNbXRVU3BEX1ZLZTdaSFdSTnYzMjV3Q3ZTamU0alAySm0xQ1JDckJINzZndEtKa1HSAeMEQVVfeXFMTkFNbFhOQ2JfZGxkb1FMcGNXaDItQVdKOVRST09rUnBnMXMwcnQ0VTAxYlJuYmdlbWprbHlGRllGUFIyeV9FeGVHLUdmbGYxVmxmZEw3N24yWHZUNm5Ca3V0clJycVN1b2o0M3RnUHNSR3FOZmxyUjNob29GekdlNlN0Y2lxbE5SODF1SXR6a3YycnR0WkRCWGpiOUt6ejBoVWg0ZHRtZDJJYzQzWHNjaktuS2YtQXlLYi0zT19jenR1MmpHQjVzT1BMWlRyOHlmZGRKaFBETV9vSFR5ZWFFU1VsYi1sbm8wbVUwX3BKeWhtWDFpYlpKYjVQbjFJRjJrZlIwclM1QXRWakV4aGVrMzJkUjUyMXUzMTA3LVNUc0ZuOGY5aTJuOHkwcHZPMWZTNXdzRHVjNmhoWEdDUFg3cGlVOXpPamJBejQzVjFkZ1RLTUp3cDZGazNyc2w4LW5JRmpJbEdWaGJHTkktM1JhUVdGSnF0cFdfMTFQR2pBcXZudHdfWWFRdDhVbDJlam0yWlRYSUNVNDNWYV9EUlVrZlBBeVZpZHJXN2RMQThUU3BaYjlEYy10OER3MmFtMF9tMk1uYVI3c1VxNVRBQTZwMWh5cGVlMDhrdTl0cnIxNUdWTDlRR2RwS0kyT1k5Y0lKQjktRnJ2VF8yWW1zWC1uLV9JWVdVdkYyZ2xJZVVCTnR4TVVJZnJuZ0RUbFRrRU8ybEpqa0VpV0RfeWNVbU13VFFWMUhHVzJNa1BqZGNKakJnWm42VkdMamFLT3lORFRBV1ZoYVk0YUNPQ3BCWjVMX0RQSVE?oc=5",
+   "published": "Wed, 02 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "তীব্র জ্বালানি সংকটে ইরান, তেহরানে রুটিন করে লোডশেডিং - Somoy News",
@@ -60,14 +86,29 @@
    "title": "বুয়েটে দিনে ৫ ঘণ্টা লোডশেডিংয়ের নোটিশ - কালবেলা",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ESm1LREFYcF9QWndwUTF1Q2pBMFJrQm5oXzdtd0UtZThfcW5ZeVVPWUxibGdGdXVNZFdpcnhnYWt6V2hKZV9HXzVZUTctQmt1TVlqTm9nYUlFb1p4R0FUdg?oc=5",
    "published": "Sun, 23 Aug 2026 07:00:00 GMT"
-  },
-  {
-   "title": "প্রথম দিনেই রুটিন ভেঙে লোডশেডিং - প্রথম আলো",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zNElMcUVkZ2JZQnM4Nkp1VGpMUTc0YWlPR0Q5RWtna2xjeWlEdU5WaVphWTFEeGNjSVNFU3BuSm5wSDVINkJxTktsbExVOGVRcjJ0dlk0XzRRVUlj0gFqQVVfeXFMTlhwVE94UXkxZG1CbnB5blBaQUFPbDlvRlRjNTZGWnJsZXV3alhVSG5pVHJIYWloczU3NFYtcVZ5bTZZdU9IQ3ZaU1lnQkhGYUR2cXg3MmJWTHJuRVZwbENXM3RnZE41ZU00dw?oc=5",
-   "published": "Wed, 20 Jul 2022 07:00:00 GMT"
   }
  ],
  "planned": [
+  {
+   "title": "আজ ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে যেসব এলাকায়",
+   "url": "https://www.bbarta24.net/national/332540",
+   "published": "2026-12-21T20:49:00+00:00",
+   "date": "2026-12-22",
+   "start": "08:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "places": "রক্ষণাবেক্ষণ কাজের জন্য মঙ্গলবার (২২ ডিসেম্বর) টানা ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে কয়েকটি এলাকায়। সকাল ৮টা থেকে বিকেল ৫টা পর্যন্ত বিদ্যুৎহীন থাকবে এসব এলাকার গ্রাহকরা।\nএ সময় যেসব এলাকায় বিদ্যুৎ থাকবে না, সেগুলো হলো-গোয়াডুরি, নীলটেক, খাঁড়াকান্দি, তালেপুর, নতুনচর খাঁড়াকান্দি ও ছাতিরচর গ্রাম।"
+  },
+  {
+   "title": "৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে যেসব এলাকায়",
+   "url": "https://www.channelionline.com/9-hours-power-supply-suspended-dhaka-areas/",
+   "published": "2026-12-21T16:00:00+00:00",
+   "date": "2026-12-22",
+   "start": "08:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "places": "বিদ্যুৎ রক্ষণাবেক্ষণ কাজের জন্য মঙ্গলবার (২২ ডিসেম্বর) ঢাকার কেরানীগঞ্জ উপজেলার কলাতিয়া ইউনিয়নে কয়েকটি এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে।\nএ সময় গোয়াডুরি, নীলটেক, খাঁড়াকান্দি, তালেপুর, নতুনচর খাঁড়াকান্দি ও ছাতিরচর গ্রামে বিদ্যুৎ সরবরাহ বন্ধ থাকবে।"
+  },
   {
    "title": "মঙ্গলবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
    "url": "https://rtvonline.com/country/422769",
@@ -96,7 +137,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.2
+   "seconds": 4.0
   },
   {
    "id": "dpdc-n",
@@ -104,13 +145,15 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 6.2
+   "seconds": 3.9
   },
   {
    "id": "dpdc-o",
    "utility": "DPDC",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='dpdc.org.bd', port=443): Max retries exceeded with url: /site/page/view_gov/27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.org.bd', port=443) at 0x7f50acc3d760"
+   "ok": true,
+   "slots_found": 0,
+   "notices_found": 0,
+   "seconds": 1.1
   },
   {
    "id": "breb-n",
@@ -118,7 +161,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.7
+   "seconds": 3.4
   },
   {
    "id": "bpdb-n",
@@ -126,15 +169,15 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 28.3
+   "seconds": 29.1
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
    "ok": true,
-   "slots_found": 0,
+   "slots_found": 2,
    "notices_found": 1,
-   "seconds": 18.6
+   "seconds": 10.0
   },
   {
    "id": "wzpdcl-n",
@@ -142,7 +185,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.8
+   "seconds": 3.5
   }
  ]
 }
