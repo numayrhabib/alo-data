@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:39:11+06:00",
+ "generated_at": "2026-12-23T10:18:24+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [
   {
@@ -96,7 +96,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.1
+   "seconds": 2.9
   },
   {
    "id": "dpdc-n",
@@ -120,7 +120,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.4
+   "seconds": 3.7
   },
   {
    "id": "bpdb-n",
@@ -128,7 +128,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 25.2
+   "seconds": 28.7
   },
   {
    "id": "nesco-n",
@@ -136,7 +136,7 @@
    "ok": true,
    "slots_found": 2,
    "notices_found": 1,
-   "seconds": 6.2
+   "seconds": 10.2
   },
   {
    "id": "wzpdcl-n",
