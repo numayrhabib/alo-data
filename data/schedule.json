@@ -1,31 +1,11 @@
 {
- "generated_at": "2026-12-24T09:33:53+06:00",
+ "generated_at": "2026-12-24T17:08:01+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [
   {
    "utility": "NESCO",
-   "area": "বিষয়: আগামী 26/12/2026 fF. শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকা প্রসঙ্গে",
-   "date": "2026-12-24",
-   "start": "07:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nesco/2026/11/4c1d37f4-469c-427d-8433-2fabf885dc0d.pdf",
-   "source_id": "nesco-n"
-  },
-  {
-   "utility": "NESCO",
-   "area": "শনিবার সাট-ডাউনে থাকবে অর্থাৎ বিদ্যুৎ সরবারহ বন্ধ থাকবে",
-   "date": "2026-12-24",
-   "start": "07:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "source_url": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-nesco/2026/11/4c1d37f4-469c-427d-8433-2fabf885dc0d.pdf",
-   "source_id": "nesco-n"
-  },
-  {
-   "utility": "NESCO",
    "area": "বিদ্যুৎ বন্ধের বিজ্ঞপ্তি: চাঁপাইনবাবগঞ্জ 132/33 কেভি গ্রিড উপকেন্দ্রের বার্ষিক মেরামত ও সংরক্ষণ কাজের জন্য 26/12/2026 তারিখ শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 22-12-2026 / দেখুন",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "start": "07:00",
    "end": "16:30",
    "ambiguous": false,
@@ -35,7 +15,7 @@
   {
    "utility": "NESCO",
    "area": "বিদ্যুৎ বন্ধের বিজ্ঞপ্তিঃ বিবিবি-5, নেসকো, রাজশাহী দপ্তরের মেহেরচন্ডী 33/11 কেভি উপকেন্দ্রের মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 26/12/2026 ইং তারিখ (রোজ শনিবার) বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 21-12-2026 / দেখুন",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "start": "08:00",
    "end": "16:00",
    "ambiguous": false,
@@ -45,8 +25,58 @@
   {
    "utility": "NESCO",
    "area": "বিবিবি, নেসকো, গোদাগাড়ী দপ্তরের আওতাধীন চাঁপাইনবাবগঞ্জ গ্রিডের 132 কেভি মেইন বাস ও গোদাগাড়ী 33/11 কেভি উপকেন্দ্রের বার্ষিক রক্ষণাবেক্ষণ ও ফিডারের পাশের গাছের শাখা কর্তনের জন্য 26/12/2026 তারিখ বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 23-12-2026 / দেখুন",
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "start": "07:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "বিবিবি,নেসকো, জয়পুরহাট দপ্তরের নতুনহাট 33/11 কেভি উপকেন্দ্রের বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 25/12/2026 ইং. তারিখ রোজ শুক্রবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 24-12-2026 / দেখুন",
+   "date": "2026-12-25",
+   "start": "08:00",
+   "end": "13:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "বিবিবি-1, নেসকো, চাঁপাইনবাবগঞ্জ দপ্তরের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, গ্রিড ও উপকেন্দ্রের রক্ষণাবেক্ষণ এবং 33 কেভি সোর্স ফিডারের পার্শ্ববর্তী গাছের ডালপালা কর্তনের জন্য -2026 তারিখ বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 24-12-2026 / দেখুন",
+   "date": "2026-12-25",
+   "start": "07:00",
+   "end": "17:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "বিবিবি-1, নেসকো, দিনাজপুর দপ্তরের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, ফকিরপাড়া 33/11 কেভি উপকেন্দ্রের রক্ষণাবেক্ষণ ও মেরামত কাজের জন্য -2026 তারিখ সংশ্লিষ্ট সকল এলাকায় বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 24-12-2026 / দেখুন",
+   "date": "2026-12-25",
+   "start": "08:00",
+   "end": "16:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "বিবিবি-2,নেসকো, দিনাজপুর দপ্তরের বালুবাড়ী 33/11 কেভি উপকেন্দ্রের বার্ষিক মেরামত ও রক্ষণাবেক্ষণ কাজের জন্য আগামী 26/12/2026 ইং. তারিখ রোজ শনিবার বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 24-12-2026 / দেখুন",
+   "date": "2026-12-25",
+   "start": "08:00",
+   "end": "12:00",
+   "ambiguous": false,
+   "source_url": "https://nesco.gov.bd/site/view/notices",
+   "source_id": "nesco-n"
+  },
+  {
+   "utility": "NESCO",
+   "area": "সেতাবগঞ্জ বিদ্যুৎ সরবরাহ, নেসকো, দিনাজপুর দপ্তরের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, উপকেন্দ্রের রক্ষণাবেক্ষণ ও মেরামত এবং 33 কেভি লাইনের পার্শ্ববর্তী গাছের শাখা-প্রশাখা কর্তনের জন্য -26 তারিখ বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 24-12-2026 / দেখুন",
+   "date": "2026-12-25",
+   "start": "08:00",
    "end": "17:00",
    "ambiguous": false,
    "source_url": "https://nesco.gov.bd/site/view/notices",
@@ -73,7 +103,7 @@
    "title": "লোড শেডিং শিডিউল",
    "url": "https://nesco.gov.bd/site/view/notices",
    "type": "page",
-   "slots": 5
+   "slots": 8
   }
  ],
  "news": [
@@ -118,18 +148,7 @@
    "published": "Wed, 20 Jul 2022 07:00:00 GMT"
   }
  ],
- "planned": [
-  {
-   "title": "শনিবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়",
-   "url": "https://ekattor.tv/news/353148",
-   "published": "2026-12-18T04:07:00+00:00",
-   "date": "2026-12-24",
-   "start": "08:00",
-   "end": "17:00",
-   "ambiguous": false,
-   "places": "শনিবার টানা ৯ ঘণ্টা বিদ্যুৎ থাকবে না যেসব এলাকায়\nএই এলাকাগুলো হলো- গোলাহাট ৩৩/১১ কেভি উপকেন্দ্রের আওতাধীন ৩৩ কেভি রেলওয়ে, ৩৩ কেভি হাজারীর হাট পিবিএস, ১১ কেভি এক্সপ্রেস, ১১ কেভি দারোয়ানী, ১১ কেভি ঢেলাপীর, ১১ কেভি টাউন-১, ১১ কেভি টাউন-২, ১১ কেভি সোনাপুকুর, ১১ কেভি পেপার মিল, ১১ কেভি হাসপাতাল ও ১১ কেভি কলোনি ফিডারের আওতাধীন সব এলাকায় বিদ্যুৎ থাকবে না।"
-  }
- ],
+ "planned": [],
  "sources": [
   {
    "id": "desco-n",
@@ -137,7 +156,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.2
+   "seconds": 3.1
   },
   {
    "id": "dpdc-n",
@@ -145,15 +164,13 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 4.0
+   "seconds": 3.1
   },
   {
    "id": "dpdc-o",
    "utility": "DPDC",
-   "ok": true,
-   "slots_found": 0,
-   "notices_found": 0,
-   "seconds": 1.3
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='dpdc.org.bd', port=443): Max retries exceeded with url: /site/page/view_gov/27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.org.bd', port=443) at 0x7f8f18ceacf0"
   },
   {
    "id": "breb-n",
@@ -161,7 +178,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.6
+   "seconds": 3.3
   },
   {
    "id": "bpdb-n",
@@ -169,15 +186,15 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 25.1
+   "seconds": 33.5
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
    "ok": true,
-   "slots_found": 5,
+   "slots_found": 8,
    "notices_found": 1,
-   "seconds": 9.0
+   "seconds": 11.9
   },
   {
    "id": "wzpdcl-n",
@@ -185,7 +202,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.7
+   "seconds": 3.4
   }
  ]
 }
