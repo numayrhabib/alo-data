@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:32:49+06:00",
+ "generated_at": "2026-12-27T05:17:53+06:00",
  "timezone": "Asia/Dhaka",
  "slots": [],
  "notices": [
@@ -106,7 +106,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 5.0
+   "seconds": 4.3
   },
   {
    "id": "dpdc-n",
@@ -120,7 +120,7 @@
    "id": "dpdc-o",
    "utility": "DPDC",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='dpdc.org.bd', port=443): Max retries exceeded with url: /site/page/view_gov/27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.org.bd', port=443) at 0x7f3a84175a90"
+   "error": "HTTPSConnectionPool(host='dpdc.org.bd', port=443): Max retries exceeded with url: /site/page/view_gov/27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.org.bd', port=443) at 0x7fe7a9245940"
   },
   {
    "id": "breb-n",
@@ -128,7 +128,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.6
+   "seconds": 3.7
   },
   {
    "id": "bpdb-n",
@@ -136,7 +136,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 26.3
+   "seconds": 28.9
   },
   {
    "id": "nesco-n",
@@ -144,7 +144,7 @@
    "ok": true,
    "slots_found": 1,
    "notices_found": 1,
-   "seconds": 5.9
+   "seconds": 6.2
   },
   {
    "id": "wzpdcl-n",
@@ -152,7 +152,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.6
+   "seconds": 3.8
   }
  ]
 }
