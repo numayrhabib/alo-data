@@ -1,48 +1,7 @@
 {
- "generated_at": "2027-01-01T23:59:17+06:00",
+ "generated_at": "2027-01-02T05:23:00+06:00",
  "timezone": "Asia/Dhaka",
- "slots": [
-  {
-   "utility": "NESCO",
-   "area": "বিক্রয় ও বিতরণ বিভাগ-2, নেসকো, রাজশাহী দপ্তরের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, হড়গ্রাম 33/11 কেভি উপকেন্দ্রের বার্ষিক রক্ষণাবেক্ষণ ও মেরামত কাজের জন্য -2027 তারিখ বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 31-12-2026 / দেখুন",
-   "date": "2027-01-02",
-   "start": "08:00",
-   "end": "13:00",
-   "ambiguous": false,
-   "source_url": "https://nesco.gov.bd/site/view/notices",
-   "source_id": "nesco-n"
-  },
-  {
-   "utility": "NESCO",
-   "area": "বিক্রয় ও বিতরণ বিভাগ-সান্তাহার, নেসকো, বগুড়া দপ্তরের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, 132/33 কেভি গ্রিড উপকেন্দ্র ও 33/11 কেভি উপকেন্দ্রের রক্ষণাবেক্ষণ কাজের জন্য -2027 তারিখ সকল এলাকায় বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 31-12-2026 / দেখুন",
-   "date": "2027-01-02",
-   "start": "08:00",
-   "end": "12:00",
-   "ambiguous": false,
-   "source_url": "https://nesco.gov.bd/site/view/notices",
-   "source_id": "nesco-n"
-  },
-  {
-   "utility": "NESCO",
-   "area": "বিবিবি-1, নেসকো, লালমনিরহাট দপ্তরের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, 33/11 কেভি উপকেন্দ্রের রক্ষণাবেক্ষণ ও মেরামত কাজের জন্য -2027 তারিখ সকল এলাকায় বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 31-12-2026 / দেখুন",
-   "date": "2027-01-02",
-   "start": "08:00",
-   "end": "16:00",
-   "ambiguous": false,
-   "source_url": "https://nesco.gov.bd/site/view/notices",
-   "source_id": "nesco-n"
-  },
-  {
-   "utility": "NESCO",
-   "area": "শিবগঞ্জ বিদ্যুৎ সরবরাহ, নেসকো, চাঁপাইনবাবগঞ্জ দপ্তরের মনাকষা ফিডারের সম্মানিত গ্রাহকদের জানানো যাচ্ছে, বিদ্যুৎ লাইনের নিকটবর্তী গাছের শাখা-প্রশাখা কর্তনের জন্য 01 ও -2027 তারিখ বিদ্যুৎ সরবরাহ বন্ধ থাকবে / 31-12-2026 / দেখুন",
-   "date": "2027-01-02",
-   "start": "09:00",
-   "end": "16:00",
-   "ambiguous": false,
-   "source_url": "https://nesco.gov.bd/site/view/notices",
-   "source_id": "nesco-n"
-  }
- ],
+ "slots": [],
  "notices": [
   {
    "utility": "BPDB",
@@ -63,7 +22,7 @@
    "title": "লোড শেডিং শিডিউল",
    "url": "https://nesco.gov.bd/site/view/notices",
    "type": "page",
-   "slots": 4
+   "slots": 0
   }
  ],
  "news": [
@@ -147,21 +106,19 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.8
+   "seconds": 4.4
   },
   {
    "id": "dpdc-n",
    "utility": "DPDC",
-   "ok": true,
-   "slots_found": 0,
-   "notices_found": 0,
-   "seconds": 2.9
+   "ok": false,
+   "error": "500 Server Error: Internal Server Error for url: https://dpdc.gov.bd/pages/notices"
   },
   {
    "id": "dpdc-o",
    "utility": "DPDC",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='dpdc.org.bd', port=443): Max retries exceeded with url: /site/page/view_gov/27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.org.bd', port=443) at 0x7f40900488c0"
+   "error": "HTTPSConnectionPool(host='dpdc.org.bd', port=443): Max retries exceeded with url: /site/page/view_gov/27 (Caused by ConnectTimeoutError(<HTTPSConnection(host='dpdc.org.bd', port=443) at 0x7f4896491d00"
   },
   {
    "id": "breb-n",
@@ -169,7 +126,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.3
+   "seconds": 4.1
   },
   {
    "id": "bpdb-n",
@@ -177,15 +134,15 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 2,
-   "seconds": 20.8
+   "seconds": 29.7
   },
   {
    "id": "nesco-n",
    "utility": "NESCO",
    "ok": true,
-   "slots_found": 4,
+   "slots_found": 0,
    "notices_found": 1,
-   "seconds": 8.2
+   "seconds": 20.5
   },
   {
    "id": "wzpdcl-n",
@@ -193,7 +150,7 @@
    "ok": true,
    "slots_found": 0,
    "notices_found": 0,
-   "seconds": 3.2
+   "seconds": 3.8
   }
  ]
 }
